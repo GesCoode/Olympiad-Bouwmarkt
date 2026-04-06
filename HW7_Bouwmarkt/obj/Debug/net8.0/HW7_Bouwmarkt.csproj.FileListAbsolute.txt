@@ -1,0 +1,14 @@
+C:\Users\jeroe\RiderProjects\HW7_Bouwmarkt\HW7_Bouwmarkt\bin\Debug\net8.0\HW7_Bouwmarkt.exe
+C:\Users\jeroe\RiderProjects\HW7_Bouwmarkt\HW7_Bouwmarkt\bin\Debug\net8.0\HW7_Bouwmarkt.deps.json
+C:\Users\jeroe\RiderProjects\HW7_Bouwmarkt\HW7_Bouwmarkt\bin\Debug\net8.0\HW7_Bouwmarkt.runtimeconfig.json
+C:\Users\jeroe\RiderProjects\HW7_Bouwmarkt\HW7_Bouwmarkt\bin\Debug\net8.0\HW7_Bouwmarkt.dll
+C:\Users\jeroe\RiderProjects\HW7_Bouwmarkt\HW7_Bouwmarkt\bin\Debug\net8.0\HW7_Bouwmarkt.pdb
+C:\Users\jeroe\RiderProjects\HW7_Bouwmarkt\HW7_Bouwmarkt\obj\Debug\net8.0\HW7_Bouwmarkt.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jeroe\RiderProjects\HW7_Bouwmarkt\HW7_Bouwmarkt\obj\Debug\net8.0\HW7_Bouwmarkt.AssemblyInfoInputs.cache
+C:\Users\jeroe\RiderProjects\HW7_Bouwmarkt\HW7_Bouwmarkt\obj\Debug\net8.0\HW7_Bouwmarkt.AssemblyInfo.cs
+C:\Users\jeroe\RiderProjects\HW7_Bouwmarkt\HW7_Bouwmarkt\obj\Debug\net8.0\HW7_Bouwmarkt.csproj.CoreCompileInputs.cache
+C:\Users\jeroe\RiderProjects\HW7_Bouwmarkt\HW7_Bouwmarkt\obj\Debug\net8.0\HW7_Bouwmarkt.dll
+C:\Users\jeroe\RiderProjects\HW7_Bouwmarkt\HW7_Bouwmarkt\obj\Debug\net8.0\refint\HW7_Bouwmarkt.dll
+C:\Users\jeroe\RiderProjects\HW7_Bouwmarkt\HW7_Bouwmarkt\obj\Debug\net8.0\HW7_Bouwmarkt.pdb
+C:\Users\jeroe\RiderProjects\HW7_Bouwmarkt\HW7_Bouwmarkt\obj\Debug\net8.0\HW7_Bouwmarkt.genruntimeconfig.cache
+C:\Users\jeroe\RiderProjects\HW7_Bouwmarkt\HW7_Bouwmarkt\obj\Debug\net8.0\ref\HW7_Bouwmarkt.dll
